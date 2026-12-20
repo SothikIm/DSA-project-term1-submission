@@ -1,6 +1,7 @@
 # Build files
 build/
 cmake-build-*/
+vcpkg_installed
 
 # Environment variables
 .env
