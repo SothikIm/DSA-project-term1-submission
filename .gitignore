@@ -1,0 +1,19 @@
+# Build files
+build/
+cmake-build-*/
+
+# Environment variables
+.env
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.a
+
+# IDE
+.vscode/
+*.depend
+*.layout

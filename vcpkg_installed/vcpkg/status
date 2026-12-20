@@ -1,0 +1,131 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 6db1dcf26d28925afc908785d95a258ac1f4cbb900e6cd314f157ce2472a636c
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: ec766a1cbd61c15f68b0902d3da595667e61ccc67b5a4e276063c066386d5fa7
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: a0fae5daa76fa05e6d3e6649f4d4b7e20be0a3a76bc9122076c4f7411a991d2b
+Description: A compression library
+Status: install ok installed
+
+Package: libmariadb
+Version: 3.4.12
+Depends: vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: d28bc3d4d915a6607b3a722168e29ef4e41e5e8ce527adf1178f91b24095432d
+Description: MariaDB Connector/C is used to connect C/C++ applications to MariaDB and MySQL databases
+Status: install ok installed
+
+Package: libmariadb
+Feature: iconv
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Description: Enables character set conversion
+Status: install ok installed
+
+Package: stb
+Version: 2026-08-02
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: fd8a29ad9e0ba15b55be25394cbf41d64fd0ad56018c6149960ddfea562e5219
+Description: public domain header-only libraries
+Status: install ok installed
+
+Package: qoi
+Version: 2026-09-27
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 085dcabacd2c4af1bef32b77efc28872c4e31bbd973fb1fea5a1ff6019a3779b
+Description: The Quite OK Image Format for fast, lossless image compression
+Status: install ok installed
+
+Package: nanosvg
+Version: 2023-12-29
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: b9eea87015a094876f9b8e364dd09c20dbfb338a2f2a5dcc0b68b6a8305c67ac
+Description: NanoSVG is a simple stupid single-header-file SVG parser. It is accompanied by a simple SVG rasterizer.
+Status: install ok installed
+
+Package: mmx
+Version: 2025-03-19
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 5fea0373692841d497389d95cde4aa3788bb4a4c434f71e7faccb88d818c6234
+Description: Single header libraries for C/C++
+Status: install ok installed
+
+Package: glfw3
+Version: 3.5.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: ff4b228ca03f7af9c818e8c50d1496160b1eede0872d7d627950ef2e8851fb0b
+Description: GLFW is a free, Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan application development. It provides a simple, platform-independent API for creating windows, contexts and surfaces, reading input, handling events, etc.
+Status: install ok installed
+
+Package: dirent
+Version: 1.26
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: fce9f6a97c0841b3af53cb43f72f86819f161d04081e300ecea95f2b352d6581
+Description: Dirent is a C/C++ programming interface that allows programmers to retrieve information about files and directories under Linux/UNIX. This project provides Linux compatible Dirent interface for Microsoft Windows.
+Status: install ok installed
+
+Package: cgltf
+Version: 1.15
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 6ba2bb52d6048327a94a462266a06d2f50ec402b66118adbc09bfb4966c5dc5f
+Description: Single-file glTF 2.0 loader and writer written in C99
+Status: install ok installed
+
+Package: miniaudio
+Version: 0.11.26
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 13291d02a889068f3219401610565f6e4f7dc42e0e8f9cb2cbd19a2ce381c3d1
+Description: Audio playback and capture library written in C, in a single source file
+Status: install ok installed
+
+Package: drlibs
+Version: 2026-03-03
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: bf875cc99340b30805c2d3440032c9df3f5b6d4acb15afcf47beabcede16db2d
+Description: Single-file audio decoding libraries for C/C++
+Status: install ok installed
+
+Package: raylib
+Version: 6.2
+Depends: cgltf, dirent, glfw3, mmx, nanosvg, qoi, stb, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Abi: 5041de78f21b078e0eef99283f49dc5365e8b0aebad21b19392a8c6c3c2387b3
+Description: A simple and easy-to-use library to enjoy videogames programming
+Default-Features: audio
+Status: install ok installed
+
+Package: raylib
+Feature: audio
+Depends: drlibs, miniaudio
+Architecture: x64-mingw-dynamic
+Multi-Arch: same
+Description: Build audio module
+Status: install ok installed
+
